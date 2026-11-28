@@ -53,4 +53,4 @@ const DynamicInput = <T extends FieldValues>({
 export default DynamicInput;
 
 
-// DO THE JOB: This component is a dynamic input field that can render different types of input fields based on the provided props. It uses Material-UI's TextField component and integrates with React Hook Form for form handling and validation. The component supports various input types, including text, email, password, and textarea, and displays error messages when validation fails.
+
