@@ -78,4 +78,3 @@ export default NewsDialog;
 
 
 
-// DO THE JOB: This component is a dialog form for adding a new article. It uses React Hook Form for form handling and validation with Yup. The form fields are dynamically generated based on the ArticleInputField configuration. When the form is submitted, it calls the createArticle function from the ArticleContext to add the new article. If successful, it shows a success toast message and resets the form; if there's an error, it shows an error toast message. The dialog can be closed by clicking the "Close" button, which also resets the form.
