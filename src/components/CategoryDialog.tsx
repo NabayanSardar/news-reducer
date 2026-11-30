@@ -108,3 +108,4 @@ const CategoryDialog = () => {
 export default CategoryDialog;
 
 
+// This is a React functional component named `CategoryDialog`. It uses the `useContext` hook to access the `CategoryContext`, which provides state and functions related to category management. The component utilizes the `useForm` hook from `react-hook-form` with validation provided by `yupResolver` and a schema defined in `categorySchema`.

@@ -53,3 +53,4 @@ const DynamicInput = <T extends FieldValues>({
 export default DynamicInput;
 
 
+// This is a generic React functional component named `DynamicInput`. It takes in several props, including `name`, `label`, `type`, `rows`, `required`, `register`, and `errors`. The component uses the `TextField` component from Material-UI to render an input field. It supports different input types, including text, email, password, and textarea. The component also handles validation errors by displaying error messages when applicable. The component is then exported as the default export of the module, allowing it to be imported and used in other parts of the application.
