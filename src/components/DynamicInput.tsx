@@ -53,3 +53,4 @@ const DynamicInput = <T extends FieldValues>({
 export default DynamicInput;
 
 
+// This is a React functional component named `DynamicInput` that is designed to work with the `react-hook-form` library. It takes in several props, including the name of the input field, label, type, number of rows (for textarea), whether the field is required, the register function from `react-hook-form`, and any validation errors.
