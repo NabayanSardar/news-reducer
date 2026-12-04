@@ -78,4 +78,3 @@ export default NewsDialog;
 
 
 
-// this is a React functional component named `NewsDialog`. It takes two props: `open`, a boolean that determines whether the dialog is open, and `onClose`, a function to close the dialog. The component uses the `useForm` hook from `react-hook-form` with validation provided by `yupResolver` and a schema defined in `articleSchema`.
