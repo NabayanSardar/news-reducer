@@ -53,4 +53,3 @@ const DynamicInput = <T extends FieldValues>({
 export default DynamicInput;
 
 
-// this component is a reusable input field that can be used in forms. It supports different input types such as text, email, password, and textarea. It uses react-hook-form for form handling and validation. The component displays an error message if there is a validation error for the input field. The label can also indicate if the field is required by displaying an asterisk next to the label.

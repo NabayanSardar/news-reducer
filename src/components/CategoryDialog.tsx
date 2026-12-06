@@ -108,4 +108,3 @@ const CategoryDialog = () => {
 export default CategoryDialog;
 
 
-// this component is used to add a new category. It uses react-hook-form for form handling and validation with yup. The form fields are dynamically generated based on the CategoryInputField array. When the form is submitted, it calls the createCategory function from the CategoryContext to add the new category. If the category is added successfully, a success toast message is shown, and the form is reset. If there is an error, an error toast message is displayed.
