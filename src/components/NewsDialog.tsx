@@ -78,3 +78,4 @@ export default NewsDialog;
 
 
 
+// this is a class example in typescript, we can also use interface to define the structure of an object.
