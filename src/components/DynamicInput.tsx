@@ -53,3 +53,4 @@ const DynamicInput = <T extends FieldValues>({
 export default DynamicInput;
 
 
+// this component is a reusable input field that can be used in forms. It supports different input types, including text, email, password, and textarea. The component uses Material-UI's TextField for styling and integrates with react-hook-form for form handling and validation. It displays error messages when validation fails and indicates required fields with an asterisk.
