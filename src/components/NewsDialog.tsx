@@ -78,3 +78,4 @@ export default NewsDialog;
 
 
 
+// this component is a dialog box that allows users to add an article. It uses react-hook-form for form handling and validation with yup. The form fields are dynamically generated based on the ArticleInputField array, and upon submission, the form data is logged to the console and the form is reset. The dialog can be opened or closed based on the 'open' prop, and it has buttons for closing the dialog and submitting the form.
