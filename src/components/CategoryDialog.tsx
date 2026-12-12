@@ -108,3 +108,4 @@ const CategoryDialog = () => {
 export default CategoryDialog;
 
 
+// This component is a dialog box that allows users to add a category. It uses react-hook-form for form handling and validation with yup. The form fields are dynamically generated based on the CategoryInputField array, and upon submission, the form data is sent to the createCategory function from the CategoryContext. The dialog can be opened or closed based on the 'openAddCategoryDialog' state, and it has buttons for closing the dialog and submitting the form. It also displays loading state and error messages if any.
