@@ -7,3 +7,4 @@ const ErrorBoundry = () => {
 export default ErrorBoundry
 
 
+// ts-ignore
